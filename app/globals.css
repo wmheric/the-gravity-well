@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #0e0e12;
+  --surface: #16161c;
+  --border: #242430;
+  --text: #c0bab2;
+  --text-strong: #e4ddd4;
+  --text-muted: #62605a;
+  --accent: #7aa4c0;
+  --accent-warm: #c4905a;
+}
+
+html {
+  background-color: var(--bg);
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: var(--font-sans), system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
