@@ -9,6 +9,8 @@ import DiagramNaiveAscent from '@/components/diagrams/DiagramNaiveAscent'
 import DiagramStraightUpFails from '@/components/diagrams/DiagramStraightUpFails'
 import DiagramOrbitalMotion from '@/components/diagrams/DiagramOrbitalMotion'
 import DiagramTurningIntoOrbit from '@/components/diagrams/DiagramTurningIntoOrbit'
+import DiagramInheritedOrbit from '@/components/diagrams/DiagramInheritedOrbit'
+import DiagramGravityAssists from '@/components/diagrams/DiagramGravityAssists'
 
 const components = {
   h1: (props: React.HTMLAttributes<HTMLHeadingElement>) => <Heading level={1} {...props} />,
@@ -19,6 +21,8 @@ const components = {
   DiagramStraightUpFails,
   DiagramOrbitalMotion,
   DiagramTurningIntoOrbit,
+  DiagramInheritedOrbit,
+  DiagramGravityAssists,
 }
 
 export async function generateStaticParams() {
